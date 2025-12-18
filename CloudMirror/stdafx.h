@@ -14,10 +14,6 @@
 
 #include "targetver.h"
 
-#ifndef NTDDI_WIN10_NI
-#error This sample requires the Windows SDK version 10.0.22598.0 or higher.
-#endif
-
 #include <stdio.h>
 #include <tchar.h>
 #include <ntstatus.h>
